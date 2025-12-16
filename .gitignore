@@ -1,0 +1,82 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb_checkpoints
+
+# Environment
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Data files (large)
+*.h5
+*.hdf5
+*.mp4
+*.avi
+*.mov
+*.mkv
+videomedia/
+results/
+casum-video/
+
+# Model weights (large)
+*.pt
+*.pth
+*.ckpt
+*.pkl
+*.pickle
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+*.cache
+tmp/
+temp/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Keep structure but ignore large files
+CSTA/data/*.h5
+CSTA/weights/**/*.pt
+!CSTA/weights/**/*.txt
+!CSTA/weights/**/*.json
+
+# Keep finalresult JSON files (they're small)
+!finalresult/*.json
+
