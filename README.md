@@ -2,6 +2,9 @@
 
 [![arXiv](https://img.shields.io/badge/arXiv-2510.26569-b31b1b.svg)](https://arxiv.org/abs/2510.26569)
 
+**Paper**: [arXiv:2510.26569](https://arxiv.org/abs/2510.26569) | [PDF](https://arxiv.org/pdf/2510.26569.pdf)  
+**Accepted at**: 32nd International Conference on MultiMedia Modeling (MMM) 2026
+
 This repository contains the code and dataset for **AdSum**, a two-stream audio-visual approach for automated video advertisement summarization. The project addresses the challenge of automatically creating shorter versions (15 seconds) of longer advertisement videos (30 seconds) by leveraging both visual and audio information.
 
 ![Pipeline](figures/pipeline.png)
@@ -128,6 +131,8 @@ If you use this dataset or code, please cite:
   year={2025}
 }
 ```
+
+**Paper**: [arXiv:2510.26569](https://arxiv.org/abs/2510.26569) | [PDF](https://arxiv.org/pdf/2510.26569.pdf)
 
 ## Acknowledgments
 
