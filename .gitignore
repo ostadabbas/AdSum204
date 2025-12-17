@@ -80,3 +80,8 @@ CSTA/weights/**/*.pt
 # Keep finalresult JSON files (they're small)
 !finalresult/*.json
 
+# Feature files (large - users should extract themselves)
+data/features/*.h5
+!data/features/README.md
+!data/features/AdSum_splits.txt
+

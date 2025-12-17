@@ -2,6 +2,15 @@
 
 ## Dataset Files
 
+### Feature Files
+
+**`features/`** - Pre-extracted features and dataset splits
+- **H5 files**: Pre-extracted visual and audio features (GoogleNet, Swin3D, BERT, wav2vec)
+- **AdSum_splits.txt**: Train/validation/test splits for the AdSum204 dataset
+- See [features/README.md](features/README.md) for details
+
+**Note**: H5 files are large and excluded from git. Users should extract features using the notebooks (`notebooks/4_extract_visual_features.ipynb`, `notebooks/5_extract_audio_features.ipynb`).
+
 ### Starting Point
 
 **`youtube_ads.csv`** - Initial data collection
